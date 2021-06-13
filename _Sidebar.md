@@ -1,4 +1,4 @@
-Table Of Contents:
+***
 > ### [Networking](https://github.com/Ninjastorm380/Networking/wiki/Networking)
 >> ### [Bases](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases)
 >>> ### [ClientBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.ClientBase)
