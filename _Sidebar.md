@@ -1,4 +1,4 @@
-Networking.dll Library Map
+Networking.dll library map
 > ### [Networking](https://github.com/Ninjastorm380/Networking/wiki/Networking)
 >> ### [Bases](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases)
 >>> ### [ClientBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.ClientBase)
