@@ -1,7 +1,7 @@
 Table Of Contents:
 > ### [Networking](https://github.com/Ninjastorm380/Networking/wiki/Networking)
 >> ### [Bases](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases)
->>> ### [ClientBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.Client)
+>>> ### [ClientBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.ClientBase)
 >>> ### [ServerBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.Server)
 >> ### [Governors](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors)
 >>> ### [LoopGovernor](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors.LoopGovernor)
