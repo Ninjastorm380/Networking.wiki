@@ -6,7 +6,7 @@ Child Namespaces: None
 
 Child Classes: None
 
-Inheritance: [System.Net.Sockets.TCPClient](https://docs.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient?view=netstandard-2.0)
+Inherits From: [System.Net.Sockets.TCPClient](https://docs.microsoft.com/en-us/dotnet/api/system.net.sockets.tcpclient?view=netstandard-2.0)
 ***
 ## Public Methods
 ### 
