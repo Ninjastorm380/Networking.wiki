@@ -10,7 +10,7 @@ Here's a quick little tutorial to get your first server and client projects up a
 
  4:) Add a loop that runs while Client.Connected is equal to true in 'Protected Friend Overrides Sub Run(Client as Networking.TCPClient)'.
 
- 5:) _**-Optional-**_ Declare a Networking.ThreadLimiter called Limiter just outside your loop and add Limiter.Limit to the inside of your loop.
+ 5:) _**-Optional-**_ Declare a Networking.ThreadLimiter called Limiter just outside your loop and add Limiter.Limit to the inside of your loop. This governor will keep your loop from spinning freely and eating CPU cycles.
 
  6:) _**-Optional-**_ Add a handler for the Reconnected event to handle ungraceful disconnections.
 
@@ -28,7 +28,7 @@ Here's a quick little tutorial to get your first server and client projects up a
 
  4:) Add a loop that runs while Client.Connected is equal to true and ServerBase.Online is equal to true in 'Protected Friend Overrides Sub Run(Client as Networking.TCPClient)'.
 
- 5:) _**-Optional-**_ Declare a Networking.ThreadLimiter called Limiter just outside your loop and add Limiter.Limit to the inside of your loop.
+ 5:) _**-Optional-**_ Declare a Networking.ThreadLimiter called Limiter just outside your loop and add Limiter.Limit to the inside of your loop. This governor will keep your loop from spinning freely and eating CPU cycles.
 
  6:) _**-Optional-**_ Add handlers for ServerBase.ServerStopped and ServerBase.ServerStarted to help with working with things like server settings
 
