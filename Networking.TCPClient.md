@@ -29,7 +29,7 @@ Checks the underlying socket and stream to determine if the connection is still 
 Enables a channel for sending and receiving data. Has no effect while `UseBufferedChannels = False`.
 
 ### `Public Sub DeactivateChannel(Channel As Byte)`
-Disables a channel. attempting to disable channel 0 will have no effect, and this meth has no effect while `UseBufferedChannels = False`.  
+Disables a channel. attempting to disable channel 0 will have no effect, and this method has no effect while `UseBufferedChannels = False`.  
 Disabled channels cannot send or receive data, and will instead drop data as it encounters it.   
 
 ### `Public Sub WriteJagged(ByRef input As Byte()(), Optional ByRef Channel As Byte = 0)`
