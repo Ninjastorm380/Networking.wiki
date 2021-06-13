@@ -1,2 +1,3 @@
 Table Of Contents:
-* [Networking Namespace](https://github.com/Ninjastorm380/Networking/wiki/Networking-Namespace)
+* [Networking](https://github.com/Ninjastorm380/Networking/wiki/Networking-Namespace)
+* [Networking.Bases](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases)
