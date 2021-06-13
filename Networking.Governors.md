@@ -4,5 +4,5 @@ Parent Class: None
 
 Child Namespaces: None
 
-Child Classes: [LoopGovernor](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors.LoopGovernor), [ServerBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.ServerBase)
+Child Classes: [LoopGovernor](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors.LoopGovernor), [LockGovernor](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors.LockGovernor)
 
