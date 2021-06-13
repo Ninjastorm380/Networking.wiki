@@ -1,9 +1,9 @@
 Table Of Contents:
 > ### [Networking](https://github.com/Ninjastorm380/Networking/wiki/Networking)
 >> ### [Bases](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases)
->>> ### [Client](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.Client)
->>> ### [Server](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.Server)
+>>> ### [ClientBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.Client)
+>>> ### [ServerBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.Server)
 >> ### [Governors](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors)
->>> ### LoopGovernor
->>> ### LockGovernor
+>>> ### [LoopGovernor](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors.LoopGovernor)
+>>> ### [LockGovernor](https://github.com/Ninjastorm380/Networking/wiki/Networking.Governors.LockGovernor)
 >> ### [TCPClient](https://github.com/Ninjastorm380/Networking/wiki/Networking.TCPClient)
