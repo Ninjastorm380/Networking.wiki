@@ -4,4 +4,4 @@ Parent Class: None
 
 Child Namespaces: None
 
-Child Classes: ClientBase, ServerBase
+Child Classes: [ClientBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.ClientBase), [ServerBase](https://github.com/Ninjastorm380/Networking/wiki/Networking.Bases.ServerBase)
